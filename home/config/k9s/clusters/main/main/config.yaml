@@ -1,20 +1,20 @@
 k9s:
   cluster: main
   namespace:
-    active: networking
+    active: ai
     lockFavorites: false
     favorites:
+      - ai
       - default
       - all
-      - networking
       - kube-system
-      - rook-ceph
-      - system-upgrade
-      - media
       - downloads
-      - monitoring
+      - rook-ceph
+      - system
+      - selfhosted
+      - media
   view:
-    active: v1/pods networking
+    active: v1/pods all
   featureGates:
     nodeShell: false
   proxy: null

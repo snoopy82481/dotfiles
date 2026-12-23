@@ -1,5 +1,3 @@
-instance_eval File.read(File.expand_path("~/.dotfiles/home/homebrew/common.Brewfile"))
-
 tap "dopplerhq/cli", "https://github.com/DopplerHQ/homebrew-doppler.git"
 tap "dopplerhq/doppler", "https://github.com/DopplerHQ/homebrew-doppler.git", trusted: true
 tap "felixkratz/formulae", trusted: true
@@ -26,8 +24,8 @@ brew "autoconf"
 brew "gettext"
 # Bourne-Again SHell, a UNIX command interpreter
 brew "bash"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@4"
+# Clone of cat(1) with syntax highlighting and Git integration
+brew "bat"
 # GNU binary tools for native development
 brew "binutils"
 # Resource monitor. C++ version and continuation of bashtop and bpytop
@@ -38,14 +36,22 @@ brew "cargo-binstall"
 brew "cilium-cli"
 # Cloudflare Tunnel client (formerly Argo Tunnel)
 brew "cloudflared"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@4"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
 # Apjanke's fork of the classic cowsay project
 brew "cowsay"
 # Tool for interacting with remote images and registries
 brew "crane"
 # Securely send things from one computer to another
 brew "croc"
+# Get a file from an HTTP, HTTPS or FTP server
+brew "curl"
 # Diff that understands syntax
 brew "difftastic"
+# File comparison utilities
+brew "diffutils"
 # Pack, ship and run any application as a lightweight container
 brew "docker"
 # Command-line DNS Client for Humans
@@ -56,26 +62,50 @@ brew "ed"
 brew "eza"
 # Like neofetch, but much faster because written mostly in C
 brew "fastfetch"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
+# Collection of GNU find, xargs, and locate
+brew "findutils"
+# User-friendly command-line shell for UNIX-like operating systems
+brew "fish"
 # Fast Lexical Analyzer, generates Scanners (tokenizers)
 brew "flex"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GNU awk utility
+brew "gawk"
 # GNU compiler collection
 brew "gcc@11"
 # TIFF library and utilities
 brew "libtiff"
 # GitHub command-line tool
 brew "gh"
+# Distributed revision control system
+brew "git"
 # C code prettifier
 brew "gnu-indent"
+# GNU implementation of the famous stream editor
+brew "gnu-sed"
+# GNU version of the tar archiving utility
+brew "gnu-tar"
+# GNU implementation of which utility
+brew "gnu-which"
 # GNU Privacy Guard (OpenPGP)
 brew "gnupg"
 # Open source programming language to build simple/reliable/efficient software
 brew "go"
 # Task is a task runner/build tool that aims to be simpler and easier to use
 brew "go-task"
+# Apply a diff file to an original
+brew "gpatch"
 # Graph visualization software from AT&T and Bell Labs
 brew "graphviz"
+# GNU grep, egrep and fgrep
+brew "grep"
 # Tool for glamorous shell scripts
 brew "gum"
+# Popular GNU data compression program
+brew "gzip"
 # Modern, extensible Python project management
 brew "hatch"
 # Kubernetes package manager
@@ -88,6 +118,8 @@ brew "htop"
 brew "icu4c@76"
 # C/C++ and Java libraries for Unicode and globalization
 brew "icu4c@77"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
 # Handy way to save and run project-specific commands
 brew "just"
 # Kubernetes CLI To Manage Your Clusters In Style!
@@ -106,6 +138,8 @@ brew "kustomize"
 brew "lazygit"
 # Fast and powerful Git hooks manager for any type of projects
 brew "lefthook"
+# Pager program similar to more
+brew "less"
 # Rainbows and unicorns in your console!
 brew "lolcat"
 # Clone of ls with colorful output, file type icons, and more
@@ -116,12 +150,16 @@ brew "lua"
 brew "make"
 # Mac App Store command-line interface
 brew "mas"
+# Collection of tools that nobody wrote when UNIX was young
+brew "moreutils"
 # Experimental optional static type checker for Python
 brew "mypy"
 # Free (GNU) replacement for the Pico text editor
 brew "nano"
 # Incremental parsing library
 brew "tree-sitter"
+# Ambitious Vim-fork focused on extensibility and agility
+brew "neovim"
 # Retrieves currently playing media, and simulates media actions
 brew "nowplaying-cli"
 # Drop-in replacement for Terraform. Infrastructure as Code Tool
@@ -132,10 +170,16 @@ brew "oxfmt"
 brew "pandoc"
 # Execute binaries from Python packages in isolated environments
 brew "pipx"
+# Modern replacement for ps written in Rust
+brew "procs"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.13"
 # Simple, modern, secure file encryption
 brew "rage"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# Utility that provides fast incremental file transfer
+brew "rsync"
 # Powerful, clean, object-oriented scripting language
 brew "ruby"
 # Install various Ruby versions and implementations
@@ -146,8 +190,12 @@ brew "rust"
 brew "rustup"
 # Terminal multiplexer with VT100/ANSI terminal emulation
 brew "screen"
+# Intuitive find & replace CLI
+brew "sd"
 # Editor of encrypted files
 brew "sops"
+# Cross-shell prompt for astronauts
+brew "starship"
 # Tail multiple Kubernetes pods & their containers
 brew "stern"
 # Opinionated Lua code formatter
@@ -158,10 +206,18 @@ brew "switchaudio-osx"
 brew "topgrade"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
+# Parser generator tool
+brew "tree-sitter-cli"
 # Modern watch command
 brew "viddy"
+# Executes a program periodically, showing output fullscreen
+brew "watch"
+# Execute commands when watched files change
+brew "watchexec"
 # Display word differences between text files
 brew "wdiff"
+# Internet file retriever
+brew "wget"
 # Extensible command-line tool to format YAML files
 brew "yamlfmt"
 # Linter for YAML files
@@ -170,10 +226,14 @@ brew "yamllint"
 brew "yazi"
 # Tool for managing your YubiKey configuration
 brew "ykman"
+# Process YAML, JSON, XML, CSV and properties documents from the CLI
+brew "yq"
 # Compression and file packaging/archive utility
 brew "zip"
 # Find security issues in GitHub Actions setups
 brew "zizmor"
+# Shell extension to navigate your filesystem faster
+brew "zoxide"
 # UNIX shell (command interpreter)
 brew "zsh"
 # CLI for GitOps continuous delivery
@@ -198,18 +258,31 @@ cask "discord"
 cask "dopplerhq/cli/doppler"
 # Launcher for *Epic Games* games
 cask "epic-games"
+# Tool to flash OS images to SD cards & USB drives
+cask "etcher"
 # Render and diff Flux GitOps repositories offline, without a cluster
 cask "home-operations/tap/flate", trusted: true
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Geometric sans serif typeface with variable weight
 cask "font-league-spartan"
+# Geometric sans serif typeface with variable weight
 cask "font-lexend"
+# Meslo LG patched with Nerd Fonts developer icons
 cask "font-meslo-lg-nerd-font"
+# Humanist sans serif typeface for Latin, Greek and Cyrillic
 cask "font-open-sans"
+# Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic
 cask "font-roboto"
+# Geometric slab serif typeface for Latin, Greek and Cyrillic
 cask "font-roboto-slab"
+# Monospaced San Francisco typeface for code and terminals
 cask "font-sf-mono"
+# San Francisco system typeface for Apple platforms
 cask "font-sf-pro"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -217,6 +290,10 @@ cask "ghostty"
 cask "gimp"
 # Web browser
 cask "google-chrome"
+# Code editor focused on stability, without AI, subscriptions, or telemetry
+cask "gram"
+# Kubectl plugin operating the kopiur Kopia-native backup operator
+cask "home-operations/tap/kopiur", trusted: true
 # Support for Logitech G gear
 cask "logitech-g-hub"
 # Desktop app for managing Kubernetes clusters
@@ -233,6 +310,8 @@ cask "sf-symbols"
 cask "slack"
 # Video game digital distribution service
 cask "steam"
+# Mesh VPN based on WireGuard
+cask "tailscale-app"
 # Open-source code editor
 cask "visual-studio-code"
 # Multimedia player
@@ -257,6 +336,7 @@ mas "Pages", id: 361309726
 mas "TestFlight", id: 899247664
 mas "Universal STIG Browser", id: 6745569917
 mas "Windows App", id: 1295203466
+mas "Xcode", id: 497799835
 mas "Yubico Authenticator", id: 1497506650
 vscode "aaron-bond.better-comments"
 vscode "adpyke.vscode-sql-formatter"
@@ -365,7 +445,12 @@ uv "babel"
 uv "pynvim"
 uv "python-lsp-server[all]", with: ["pylsp-mypy"]
 krew "browse-pvc"
-krew "kopiur/kopiur"
+krew "cnpg"
+krew "ctx"
+krew "get-all"
+krew "klock"
+krew "kopiur"
+krew "marvin"
 krew "rook-ceph"
 krew "stern"
 krew "view-secret"

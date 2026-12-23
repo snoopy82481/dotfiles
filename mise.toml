@@ -27,8 +27,10 @@ git_email = "stephen.r.beale@gmail.com"
   "zsh",
   "fish",
 ] }
+"~/.config/fish/conf.d/memini.fish" = { source = "~/.dotfiles/home/config/fish/conf.d/memini.fish", mode = "symlink" }
 "~/.gitconfig" = { source = "~/.dotfiles/home/gitconfig.tmpl", mode = "template" }
 "~/.gitignore_global" = { source = "~/.dotfiles/home/gitignore_global", mode = "symlink" }
+"~/.nanorc" = { source = "~/.dotfiles/home/nanorc", mode = "symlink" }
 "~/.ssh/config" = { source = "~/.dotfiles/home/ssh/config.tmpl", mode = "template" }
 "~/.ssh/allowed_signers" = { source = "~/.dotfiles/home/ssh/allowed_signers", mode = "symlink" }
 "~/.claude/CLAUDE.md" = { source = "~/.dotfiles/home/config/agents/AGENTS.md", mode = "symlink" }
@@ -65,3 +67,6 @@ else
     "$FISH" -c 'curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source && fisher update'
 fi
 '''
+
+[tools]
+uv = "0.13.5"
